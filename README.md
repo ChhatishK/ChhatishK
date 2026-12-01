@@ -15,7 +15,7 @@ Building immersive AI applications with modern web technologies.
 
 ## 🚀 About Me
 
-- 💼 Software Engineer working on **ChatReal.ai**
+- 💼 Software Engineer working on **[ChatReal.ai](https://chatreal.ai)**
 - 🌍 Building AI-powered 3D web experiences using **React Three Fiber & Three.js**
 - ⚛️ Passionate about **React, TypeScript, scalable architecture, and clean UI**
 - 🌱 Currently exploring
